@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Verify file removal",
+			"type": "shell",
+			"command": "powershell -NoProfile -Command \"Test-Path 'c:\\Users\\mimiv\\source\\repos\\rideapp\\ride-app\\app\\(tabs)\\create.tsx' | Write-Output\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
